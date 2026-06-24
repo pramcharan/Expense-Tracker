@@ -1,0 +1,8 @@
+expense-tracker-backend/node_modules
+expense-tracker-frontend/node_modules
+
+expense-tracker-backend/.env
+expense-tracker-frontend/.env
+
+dist
+build
