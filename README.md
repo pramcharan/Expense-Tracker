@@ -28,3 +28,6 @@ cd expense-tracker-frontend
 npm install
 # create .env with VITE_API_URL
 npm run dev
+
+# Screenshots
+Will Add Soon...
